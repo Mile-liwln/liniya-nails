@@ -1,0 +1,21 @@
+{
+  "name": "liniya-nails",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --env-file-if-exists=.env server/index.js",
+    "build": "vite build",
+    "start": "node --env-file-if-exists=.env server/index.js --production"
+  },
+  "dependencies": {
+    "@fontsource-variable/manrope": "^5.3.0",
+    "@fontsource/unbounded": "^5.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "axios": "^1.21.1",
+    "express": "^5.3.0",
+    "express-session": "^1.19.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "vite": "^8.4.0"
+  }
+}
